@@ -1,0 +1,85 @@
+/* style.css - split from index.html */
+:root{
+  --bg:#f8fbff;
+  --card:#ffffff;
+  --muted:#7b8aa3;
+  --accent1: #ffd6e0;
+  --accent2: #c4f0ff;
+  --accent3: #fff1c9;
+  --primary:#ff6b9a;
+  --glass: rgba(255,255,255,0.6);
+  --radius:18px;
+  --max-width:1100px;
+}
+*{box-sizing:border-box}
+html,body{height:100%}
+body{
+  margin:0;
+  font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  background: radial-gradient(1200px 600px at 10% 10%, rgba(255,200,230,0.12), transparent 6%),
+              radial-gradient(1000px 400px at 90% 90%, rgba(180,235,255,0.07), transparent 6%),
+              var(--bg);
+  -webkit-font-smoothing:antialiased;
+  color:#123241;
+  line-height:1.45;
+  padding:32px;
+  display:flex;
+  justify-content:center;
+}
+.wrap{
+  width:100%;
+  max-width:var(--max-width);
+  margin:12px;
+  position:relative;
+}
+header{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  margin-bottom:28px;
+}
+.brand{display:flex;gap:12px;align-items:center;text-decoration:none;color:inherit}
+.logo{width:54px;height:54px;border-radius:12px;background:linear-gradient(135deg,var(--accent1),var(--accent2));display:flex;align-items:center;justify-content:center;box-shadow:0 6px 18px rgba(18,50,65,0.06), inset 0 -6px 18px rgba(255,255,255,0.25);flex-shrink:0}
+.logo svg{width:34px;height:34px}
+.brand h1{font-family:"Comfortaa", Inter, sans-serif;font-size:18px;margin:0;letter-spacing:0.2px}
+nav{display:flex;gap:10px;align-items:center}
+nav a{text-decoration:none;color:var(--muted);font-weight:600;padding:8px 12px;border-radius:10px;transition:all .18s ease}
+nav a:hover{color:var(--primary);transform:translateY(-2px)}
+.cta{background:linear-gradient(90deg,var(--primary),#ff8fb1);color:#fff;border:none;padding:10px 14px;border-radius:12px;font-weight:700;cursor:pointer;box-shadow:0 8px 24px rgba(255,107,154,0.18)}
+.hero{display:grid;grid-template-columns:1fr 420px;gap:28px;align-items:center;background:linear-gradient(180deg, rgba(255,255,255,0.7), rgba(255,255,255,0.45));padding:32px;border-radius:var(--radius);box-shadow:0 10px 40px rgba(17,45,68,0.06);overflow:hidden}
+.hero-left h2{font-family:"Comfortaa", Inter, sans-serif;font-size:36px;margin:0 0 8px 0;line-height:1.05;color:#0f2b3a}
+.hero-left p{color:var(--muted);margin:0 0 20px}
+.hero-cta{display:flex;gap:12px;align-items:center}
+.ghost{background:transparent;border:1px solid rgba(10,20,30,0.06);padding:10px 14px;border-radius:12px;cursor:pointer;color:var(--muted)}
+.hero-card{background:linear-gradient(135deg, rgba(255,255,255,0.85), rgba(255,255,255,0.65));border-radius:16px;padding:18px;box-shadow:0 12px 30px rgba(12,40,60,0.06);display:flex;flex-direction:column;gap:10px;align-items:center;text-align:center}
+.hero-art{width:220px;height:160px;background:linear-gradient(120deg,var(--accent2),var(--accent3));border-radius:14px;display:flex;align-items:center;justify-content:center;position:relative;overflow:visible}
+.pill{margin-top:8px;display:inline-flex;gap:8px;align-items:center;padding:8px 12px;background:var(--glass);border-radius:999px;box-shadow:inset 0 -4px 12px rgba(255,255,255,0.45);font-weight:600;color:#123241}
+.features{margin-top:22px;display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.feature{background:var(--card);padding:16px;border-radius:14px;box-shadow:0 8px 18px rgba(16,44,60,0.03);display:flex;gap:12px;align-items:flex-start}
+.icon{width:48px;height:48px;border-radius:12px;display:flex;align-items:center;justify-content:center;background:linear-gradient(135deg,var(--accent1),var(--accent2));flex-shrink:0}
+.feature h3{margin:0;font-size:15px}
+.feature p{margin:6px 0 0;color:var(--muted);font-size:14px}
+.section{margin-top:28px;display:grid;grid-template-columns:2fr 1fr;gap:18px;align-items:start}
+.testimonials{background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));padding:18px;border-radius:14px;box-shadow:0 10px 30px rgba(12,40,60,0.04)}
+.testimonial{display:flex;gap:12px;align-items:center;padding:12px;border-radius:12px;margin-bottom:12px;background:transparent}
+.avatar{width:56px;height:56px;border-radius:12px;background:linear-gradient(45deg,#ffd6e0,#c4f0ff);display:flex;align-items:center;justify-content:center;font-weight:700;color:#123241}
+.rating{color:#ffb86b;font-weight:700;margin-left:auto}
+.pricing{background:var(--card);padding:18px;border-radius:14px;box-shadow:0 8px 20px rgba(12,40,60,0.04)}
+.price-tier{padding:12px;border-radius:12px;margin-bottom:12px;background:linear-gradient(180deg, rgba(255,255,255,0.98), rgba(250,250,255,0.95));border:1px dashed rgba(0,0,0,0.03)}
+.price-tier h4{margin:0 0 6px 0}
+.price{font-size:22px;font-weight:800;color:var(--primary)}
+.contact{margin-top:18px;padding:16px;border-radius:14px;background:linear-gradient(180deg, rgba(255,255,255,0.9), rgba(255,255,255,0.75));box-shadow:0 10px 24px rgba(12,40,60,0.04)}
+label{display:block;margin-bottom:6px;font-size:13px;color:var(--muted)}
+input,textarea,button{font-family:inherit}
+input,textarea{width:100%;padding:10px;border-radius:10px;border:1px solid rgba(12,40,60,0.06);margin-bottom:10px}
+textarea{min-height:100px;resize:vertical}
+.muted{color:var(--muted);font-size:13px}
+footer{margin-top:30px;text-align:center;color:var(--muted);font-size:13px}
+@media (max-width:960px){.hero{grid-template-columns:1fr;padding:18px}.features{grid-template-columns:repeat(2,1fr)}.section{grid-template-columns:1fr;gap:14px}nav{display:none}}
+@media (max-width:520px){.features{grid-template-columns:1fr}body{padding:18px}.logo{width:46px;height:46px}.logo svg{width:28px;height:28px}.hero-left h2{font-size:26px}}
+.floaty{position:absolute;border-radius:999px;filter: blur(20px);opacity:.72;pointer-events:none;animation: floaty 6s ease-in-out infinite}
+.floaty.one{width:220px;height:220px;left:-40px;top:-40px;background:linear-gradient(90deg,#ffd6e0, #fff1c9)}
+.floaty.two{width:160px;height:160px;right:-40px;bottom:-60px;background:linear-gradient(90deg,#c4f0ff,#ffd6e0);animation-duration:8s;opacity:.55}
+@keyframes floaty{0%{transform: translateY(0px) rotate(0deg)}50%{transform: translateY(-18px) rotate(6deg)}100%{transform: translateY(0px) rotate(0deg)}}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
